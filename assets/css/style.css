@@ -582,3 +582,9 @@ main > section:last-child{padding-bottom:calc(clamp(4rem,8vw,7rem) + 150px)}
 .eco-note svg{width:22px;height:22px;flex:none;color:#9FCBA9;margin-top:1px}
 .eco-note strong{color:#fff;font-weight:600}
 .eco-note a{color:#fff}
+/* Runde 10: Über mich ohne Gesicht (Schwarm-Foto), Galerie mit 5 Fotos */
+.about .photo.schwarm{aspect-ratio:4/3;border-radius:var(--radius-lg)}
+.about .photo.schwarm img{object-position:50% 50%}
+.photo-note.on-sky{right:1.4rem;bottom:1.2rem;color:#fff;text-shadow:0 1px 10px rgba(29,67,80,.45),0 0 2px rgba(29,67,80,.35)}
+.gallery .photo:nth-child(5):last-child{grid-column:span 2}
+@media (max-width:860px){.gallery .photo:nth-child(5):last-child{grid-column:auto;grid-row:span 2}}
